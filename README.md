@@ -1,1 +1,1 @@
-# ipt101-activities
+# Repo for IPT101 Activitie
